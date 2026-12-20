@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Permission to use the internet (needed by Firebase and Glide) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Lahore Museum"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LahoreMuseum">
+
+        <!-- The LAUNCHER screen: the first one that opens -->
+        <activity
+            android:name=".splashactivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Every other screen must be declared here, or the app crashes when opening it -->
+        <activity android:name=".loginactivity" android:exported="false" />
+        <activity android:name=".registeractivity" android:exported="false" />
+        <activity android:name=".MainActivity" android:exported="false" />
+        <activity android:name=".detailactivity" android:exported="false" />
+        <activity android:name=".settingsactivity" android:exported="false" />
+
+    </application>
+
+</manifest>

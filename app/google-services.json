@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "320640304851",
+    "firebase_url": "https://lahore-museum-ce6ca-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "lahore-museum-ce6ca",
+    "storage_bucket": "lahore-museum-ce6ca.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:320640304851:android:65defe4b0fb1282f41f626",
+        "android_client_info": {
+          "package_name": "com.example.lahoremeuseum"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfUWtOPU8z7H-kQAtWNSRhCtZX3T-7MNY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,9 @@
+<resources>
+
+    <style name="Base.Theme.LahoreMuseum" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">#8C3B2A</item>
+    </style>
+
+    <style name="Theme.LahoreMuseum" parent="Base.Theme.LahoreMuseum" />
+
+</resources>
